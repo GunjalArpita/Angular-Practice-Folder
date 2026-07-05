@@ -1,0 +1,13 @@
+.special{
+    background-color: yellow;
+}
+.modified{
+    font-style: italic;
+}
+.saved{
+    font-size: 30px;
+
+}
+.textspecial{
+    color: red;
+}

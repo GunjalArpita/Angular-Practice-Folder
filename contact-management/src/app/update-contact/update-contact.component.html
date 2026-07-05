@@ -1,0 +1,45 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-5">
+            <div class="image">
+                <img src="" alt="" class="img-fluid">
+
+            </div>
+        </div>
+        <!--form-->
+        <div class="col-md-6">
+            <div class="card">
+                <h5>Update Contact</h5>
+                <div class="row">
+                    <form >
+                        <div class="form-group mb-1">
+                            <label for="name">First name</label>
+                            <input type="text" class="form-control"  placeholder="Enter name" name="firstname" [(ngModel)]="contactdata.firstname">
+                        </div>
+
+                        <div class="form-group mb-1">
+                            <label for="name">Last name</label>
+                            <input type="text" class="form-control"  placeholder="Enter last name" name="lasttname" [(ngModel)]="contactdata.lastname">
+                        </div>
+
+                        <div class="form-group mb-1">
+                            <label for="name"> phone number</label>
+                            <input type="text" class="form-control" placeholder="Enter phone number" name="phonenumber" [(ngModel)]="contactdata.phonenumber">
+                        </div>
+                        
+                        <div class="form-group mb-1">
+                            <label for="name">city </label>
+                            <input type="text" class="form-control" placeholder="Enter city" name="city" [(ngModel)]="contactdata.city">
+                        </div>
+                        
+                        <div class="text-center mt-2">
+                            <button type="submit"  (click)="update()" class="btn btn-primary">Update</button>
+                            <button type="submit" class="btn btn-success" routerLink="/contactlist">Back</button>
+                    </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

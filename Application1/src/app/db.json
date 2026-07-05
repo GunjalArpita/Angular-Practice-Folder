@@ -1,0 +1,18 @@
+{
+    "users":
+    [
+    {
+    "name":"john ",
+    "age":25,
+    "city":"Korea"
+    },
+    { "name":"charlie ",
+    "age":60,
+    "city":"Canada"
+    },
+    { "name":"robert ",
+    "age":300,
+    "city":"America"
+    }
+    ]
+    } 

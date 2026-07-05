@@ -1,0 +1,17 @@
+
+<h1>perent component</h1>
+<!-- -->
+<app-childcomp [lastname]="lname" [parentData]="name"  (childEvent)="message=$event"></app-childcomp>
+
+<h5>from child {{message}}</h5>
+<!-- parent to child -->
+<!-- <app-childcomp (childEvent)="messages($event)"></app-childcomp> -->
+
+
+<h1 #h1>hello </h1>
+<!-- <app-childcomp #childComp (childevent)="increment()"></app-childcomp> -->
+<!-- <button onclick="inc()"></button>
+<button onclick="dec()"></button> -->
+
+
+<h1 setBackground>some directives</h1>

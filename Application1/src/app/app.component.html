@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!-- 1. cd Application , ng serve -->
+<!--DATA BINDING-->
+<!--1.interpolation=.ts to .html -->
+<p>{{title1}} {{name}}</p>
+<h5>{{class}}</h5>
+<hr>
+<!-- 2. property binding=it is a technique used to bind a property of DOM element to property in component class-->
+ <!--binds 'disabled' attribute of the button in component class.button disabled if 'isDisabled' is true-->
+<div>
+  <p>{{title2}}</p>
+  <button [disabled]="isDisabled">click me!</button>
+</div>
+<hr>
+<!-- 3. Event binding=allow to listen to & handle events such as click,key presses or mouse movements-->
+ <!--when button clicked,incrementcount method called and count property incremented-->
+ <div>
+  <p>{{title3}}</p>
+  <p>count:{{count}}</p>
+ <button (click)="incrementcount()">Increment</button>
+  <p>count1:{{count1}}</p>
+  <button (click)="decrementcount()">decrement</button>
+ </div>
+<hr>
+ <!-- 4.two way data binding=synchronize data between component class and view .changes in component class automatically reflect in view,
+  and changes in view automatically update the component-->
+  <!--when user type in input feild ,the 'name ' property is updated and any changes to 'name' property reflected in input feild-->
+  <div>
+    <p>{{title4}}</p>
+    <input [(ngModel)]="names" placeholder="enter name">
+    <p>your name is:{{names}}</p>
+  </div>
+<hr>
+  <!--ng-templates=hidden format-->
+<p>ng-templete</p>
+  <ng-template >
+    this is template content
+  </ng-template>
+<hr>
+<!-- ng-templete and reference variable -->
+<p>ng-template and reference variable </p>
+<button (click)="togglemsg()">toggle message</button>
+<ng-container *ngIf="showmsg ; else nomsg">this message is visible now</ng-container>
+<ng-template #nomsg> message is hidden</ng-template>
+<hr>
+<!--structural directives-->
+  <!--1.ngIf=angular directives that conditionally includes templetes based on value of an expression  -->
+  <!---->
+  <p>{{title5}}</p>
+  <button (click)="togglecondition()">toggle condition</button>
+<div *ngIf="condition">
+this content is visible only if 'condition' is true.
+</div>
+<hr>
+<!-- 2.ngFor=used to iterate over list of items and render template for each item.  -->
+ <p>{{title6}}</p>
+ <ul>
+  <li *ngFor="let item of items; let i=index">index:{{i}}-item:{{item}}</li>
+ </ul>
+
+ <ul>
+  <li *ngFor="let item of items1;trackBy:trackByItems">{{item.name}}</li>
+ </ul>
+ <hr>
+  <!--3. ng switch-->
+  <p>ngSwitch {{day}}</p>
+  <div [ngSwitch]="day">
+  <p *ngSwitchCase="'monday'">have a great monday!!!!</p>
+  <p *ngSwitchCase="'tuesday'">have a great tuesday!!!!</p>
+  <p *ngSwitchCase="'wednesday'">have a great wednesday!!!!</p>
+  <p *ngSwitchCase="'thursday'">have a great thursday!!!!</p>
+  <p *ngSwitchCase="'friday'">have a great friday!!!!</p>
+  <p *ngSwitchCase="'saturday'">have a great satday!!!!</p>
+  <p *ngSwitchCase="'sunday'">have a great sunday!!!!</p>
+  <p *ngSwitchDefault>invalid</p>
+ </div>
+ <hr>
+
+ <!--ngstyle-->
+ <div [ngStyle]="myStyles">Welcome,we are learning = {{title7}}</div>
+<hr>
+
+ <!--ngclass-->
+ <p [ngClass]="myClass">this div is : / special / modified /saved</p>
+ <p [ngClass]="['textspecial','special']">hello</p>
+<hr>
+
+<!-- pipe -builtinchanges input string--><!-- date full,short,medium-->
+ <div>Built in pipe</div>
+<h4>{{pipename | uppercase}}</h4>
+<h4>{{pipename | lowercase}}</h4>
+<h4>{{pipename | slice:5}}</h4>  
+<h4>{{pipenum | percent}}</h4> <!--convet in percentage-->
+<h4>{{pipenum | percent:'4.3-5'}}</h4>
+<h4>{{pipenum | currency}}</h4><!--currency pipe number to string,default is in $-->
+<h4>{{pipenum | currency:'INR'}}</h4>
+<hr>
+<!-- pipe custom -->
+
+ <div>custom pipe =reversting</div>
+<h3>{{'hello'| reversestring}}</h3>
+<h3>{{'ARPITA'| reversestring}}</h3>
+<hr>
+
+<!-- component interaction-->
+<app-parentcomp> </app-parentcomp>
+<hr>
+
+<!-- router 
+ -app.routes.ts file
+ -to see changes change the url by /home or /login or /contactus, hit enter -->
+ <p>router</p>
+<nav>
+<ul>
+    <li> <a routerLink="/home">home </a></li>
+    <li><a routerLink="/contactus"> contactus</a></li>
+    <li><a routerLink="/login"> login</a></li>
+</ul>
+</nav>
+
+<router-outlet> </router-outlet>
+<hr>
+<!--for services-->
+
+<app-login></app-login>
+<hr>
+<!--form  
+-1.templatedrivenform-->
+<app-templatedrivenforms></app-templatedrivenforms>
+<hr>
+ 
+<!--
+2.reactiveforms-->
+<app-reactiveforms></app-reactiveforms>
+
+
+<!--custom directives
+color.directives-->
+<h1 setbackground>setbackground</h1>
+
+<!--ngmodules-all import are at one place
+-auth file.-->
+
+
+<!-- in db.json  --json-server --watch db.json 
+1.-change path to app and then run 2.-to run ,open this url you get the data of json
+3.copy path after run (endpoints) and paste on new tab ,press enter and get data of db.json
+4.in postman paste the endpoint link and use get method and see results at bottom
+5.you can add data in it using put and check it in a brower -->
+
+
+<app-carousel></app-carousel>

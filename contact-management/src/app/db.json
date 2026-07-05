@@ -1,0 +1,97 @@
+{
+  "users": [
+    {
+      "id": "8e79",
+      "firstname": "Rohit",
+      "lastname": "Sharma",
+      "phonenumber": "1111111111",
+      "city": "Maharashtra"
+    },
+    {
+      "id": "583a",
+      "firstname": "Virat",
+      "lastname": "Kohli",
+      "phonenumber": "2222222222",
+      "city": "Rajasthan"
+    },
+    {
+      "id": "3c92",
+      "firstname": "Mahendrasingh",
+      "lastname": "Dhoni",
+      "phonenumber": "3333333333",
+      "city": "Chennai"
+    },
+    {
+      "id": "08f6",
+      "firstname": "suryakumar",
+      "lastname": "Yadav",
+      "phonenumber": "4444444444",
+      "city": "Maharashtra"
+    },
+    {
+      "id": "3979",
+      "firstname": "Sachin",
+      "lastname": "Tendulkar",
+      "phonenumber": "5555555555",
+      "city": "Maharashtra"
+    }
+  ],
+  "signup": [
+    {
+      "id": "a676",
+      "name": "Dhananjay",
+      "email": "dg@gmail.com",
+      "password": "dg"
+    },
+    {
+      "id": "1a9b",
+      "name": "Arpita Bharat Gunjal",
+      "email": "gunjalarpita80@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "34ab",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "password": "abc"
+    },
+    {
+      "id": "6ab9",
+      "name": "prachi",
+      "email": "prachi@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "612f",
+      "name": "prachi",
+      "email": "prachi@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "6191",
+      "name": "Arpita Bharat Gunjal",
+      "email": "gunjalarpita@gmail.com",
+      "password": "123"
+    }
+  ],
+  "contactus": [
+    {
+      "id": "19f8",
+      "name": "dg",
+      "email": "dg@gmail.com",
+      "message": "delete"
+    },
+    {
+      "id": "8d0e",
+      "name": "prachi",
+      "email": "prachi@gmail.com",
+      "message": "deleting problem"
+    },
+    {
+      "id": "a8a6",
+      "name": "prachi",
+      "email": "prachi@gmail.com",
+      "message": "App is not working properly"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!-- [formgroup] bind with myform .same name a use in comp.ts
+     instead of name to the input feild we give formcontrolName="",use same in .ts
+     -->
+<h4>Reactive form-Login form</h4>
+<form [formGroup]="myForm"  (ngSubmit)="onSubmit(myForm)">
+<div>
+    <label for="">firstname</label>
+    <input type="text" formControlName="firstname" >
+</div>
+<div>
+    <label for="">middlename</label>
+    <input type="text" formControlName="middlename" >
+
+</div>
+<div>
+    <label for="">lastname</label>
+    <input type="text" formControlName="lastname" >
+</div>
+<div>
+    <label for="">email</label>
+    <input type="email" formControlName="email">
+</div>
+<div>
+    <label for="">gender</label><br>
+    <input type="radio" value="male" formControlName="gender">male
+    <br>
+    <input type="radio" value="female" formControlName="gender">female
+</div>
+<button type="submit">Login</button>
+</form>
